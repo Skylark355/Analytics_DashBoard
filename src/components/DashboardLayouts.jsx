@@ -3,15 +3,17 @@ import { Outlet } from "react-router-dom";
 // import Sidebar from "./Sidebar";
 // import Sidebar from "./sidebar";
 import TopBar from "./TopBar";
+
+import SidebarMenu from "./sidebar.jsx";
 // import SidebarMenu from "./sidebar";
-import Sidebar from "./Sidebar/SideBar.jsx";
+// import Sidebar from "./sidebar/SideBar.jsx";
 // import Sidebar from "./sidebar";
 
 export default function DashboardLayout() {
   return (
     <div className="flex min-h-screen bg-gray-100">
       {/* Sidebar */}
-  <Sidebar />
+<SidebarMenu />
 
       {/* Right section: topbar + page content */}
       <div className="flex-1 flex flex-col">
