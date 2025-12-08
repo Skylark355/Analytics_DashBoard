@@ -23,13 +23,13 @@ const TopEvents = () => {
       <h2 className="text-xl md:text-2xl font-semibold mb-4">Top Events</h2>
 
       <div className="w-full h-64 md:h-80">
-        <ResponsiveContainer width="100%" height="100%">
+        <ResponsiveContainer width="100%" height="122%">
           <BarChart layout="vertical" data={data}>
             <CartesianGrid strokeDasharray="3 3" />
             <XAxis type="number" />
             <YAxis type="category" dataKey="name" width={80} />
             <Tooltip />
-            <Bar dataKey="value" fill="#F59E0B" />
+            <Bar dataKey="value" fill="#F59E0B" radius={[0, 10, 10, 0]} />
           </BarChart>
         </ResponsiveContainer>
       </div>

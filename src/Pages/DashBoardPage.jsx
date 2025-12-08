@@ -1,6 +1,7 @@
 import React from 'react'
 import DashboardCards from '../components/DashBoardCards'
 import Charts from '../components/Charts'
+import DashBoradBottomCard from '../components/DashBoradBottomCard'
 
 const DashBoardPage = () => {
   return (
@@ -9,6 +10,7 @@ const DashBoardPage = () => {
       <span className='text-gray-500 text-lg'>Welcome back! Here's what's happening today.</span>
       <DashboardCards />
       <Charts />
+      <DashBoradBottomCard />
     </div>
   )
 }

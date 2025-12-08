@@ -67,13 +67,13 @@ const WeeklyActivity = () => {
           <LineChart data={data[activeTab]}>
             <CartesianGrid strokeDasharray="3 3" />
             <XAxis dataKey="day" />
-            <YAxis />
+            <YAxis  />
             <Tooltip />
             <Line
               type="monotone"
               dataKey="value"
               stroke="#6366F1"
-              strokeWidth={3}
+              strokeWidth={2}
               dot={{ r: 4 }}
             />
           </LineChart>
