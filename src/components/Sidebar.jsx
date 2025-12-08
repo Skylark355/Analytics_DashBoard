@@ -10,7 +10,7 @@ import {
   XMarkIcon,
 } from "@heroicons/react/24/outline";
 
-const Sidebar = () => {
+const SidebarMenu = () => {
   const [open, setOpen] = useState(false);
   const location = useLocation(); // to detect current path
 
@@ -83,4 +83,4 @@ const Sidebar = () => {
   );
 };
 
-export default Sidebar;
+export default SidebarMenu;
