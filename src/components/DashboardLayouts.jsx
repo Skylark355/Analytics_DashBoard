@@ -4,7 +4,7 @@ import { Outlet } from "react-router-dom";
 // import Sidebar from "./sidebar";
 import TopBar from "./TopBar";
 // import SidebarMenu from "./sidebar";
-import Sidebar from "./Sidebar/SideBar";
+import Sidebar from "./Sidebar/SideBar.jsx";
 // import Sidebar from "./sidebar";
 
 export default function DashboardLayout() {
