@@ -19,11 +19,11 @@ const data = [
 
 const TopEvents = () => {
   return (
-    <div className="bg-white rounded-2xl shadow p-5 md:p-7 w-full mt-8">
-      <h2 className="text-xl md:text-2xl font-semibold mb-4">Top Events</h2>
+    <div className="bg-white rounded-2xl shadow p-5 md:p-7 w-full mt-8 ">
+      <h2 className="text-xl md:text-2xl font-semibold mb-6">Top Events</h2>
 
       <div className="w-full h-64 md:h-80">
-        <ResponsiveContainer width="100%" height="122%">
+        <ResponsiveContainer width="100%" height="120%">
           <BarChart layout="vertical" data={data}>
             <CartesianGrid strokeDasharray="3 3" />
             <XAxis type="number" />

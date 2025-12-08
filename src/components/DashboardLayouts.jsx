@@ -7,7 +7,7 @@ export default function DashboardLayout() {
   return (
     <div className="flex min-h-screen bg-gray-100">
       {/* Sidebar */}
-      <SideBar />
+      <SideBar  />
 
       {/* Right section: topbar + page content */}
       <div className="flex-1 flex flex-col">
